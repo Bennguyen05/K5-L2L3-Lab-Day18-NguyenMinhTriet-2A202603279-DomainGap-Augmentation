@@ -1,0 +1,81 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Thêm fliplr 0.5 vào thu1 để đo riêng tác động của lật ngang.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 60,
+  "labels": "1e1887982c8c",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 22,
+        "tp": 7,
+        "fp": 7,
+        "ap50": 48.0,
+        "recall": 31.8,
+        "precision": 50.0
+      },
+      "car": {
+        "support": 78,
+        "tp": 59,
+        "fp": 15,
+        "ap50": 80.1,
+        "recall": 75.6,
+        "precision": 79.7
+      },
+      "all": {
+        "support": 100,
+        "tp": 66,
+        "fp": 22,
+        "ap50": 64.0,
+        "recall": 66.0,
+        "precision": 75.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 2,
+        "ap50": 99.2,
+        "recall": 92.3,
+        "precision": 92.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 2,
+        "ap50": 99.6,
+        "recall": 95.8,
+        "precision": 95.8
+      }
+    }
+  }
+}

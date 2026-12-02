@@ -1,0 +1,82 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Thêm mosaic vào thu3 để xem ghép ảnh có cải thiện phát hiện vật nhỏ.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "mosaic": 1.0
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 60,
+  "labels": "1e1887982c8c",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 22,
+        "tp": 7,
+        "fp": 4,
+        "ap50": 47.1,
+        "recall": 31.8,
+        "precision": 63.6
+      },
+      "car": {
+        "support": 78,
+        "tp": 54,
+        "fp": 16,
+        "ap50": 75.7,
+        "recall": 69.2,
+        "precision": 77.1
+      },
+      "all": {
+        "support": 100,
+        "tp": 61,
+        "fp": 20,
+        "ap50": 61.4,
+        "recall": 61.0,
+        "precision": 75.3
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 1,
+        "ap50": 95.4,
+        "recall": 92.3,
+        "precision": 96.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 1,
+        "ap50": 97.7,
+        "recall": 95.8,
+        "precision": 97.9
+      }
+    }
+  }
+}
